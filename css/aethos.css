@@ -381,6 +381,10 @@ form.signal-form { display: flex; flex-direction: column; gap: 1.35rem; }
   .work-card.col-7, .work-card.col-5, .work-card.col-6, .work-card.col-4, .work-card.col-8 { grid-column: span 12; }
   .studio-grid, .contact-grid { grid-template-columns: 1fr; }
 }
+/* On a short laptop screen the metrics reach the bottom edge, where the readout sits. */
+@media (max-height: 860px) {
+  [data-coords] { visibility: hidden; }
+}
 @media (max-width: 560px) {
   .metrics { gap: 1.25rem 2rem; }
 }
