@@ -384,6 +384,10 @@ form.signal-form { display: flex; flex-direction: column; gap: 1.35rem; }
 @media (max-width: 560px) {
   .metrics { gap: 1.25rem 2rem; }
 }
+@media (max-width: 420px) {
+  .orbital { gap: 0.7rem; }
+  .orbital button { letter-spacing: 0.06em; }
+}
 
 /* ---- Reduced motion: kill the field + view transitions, keep it legible ---- */
 @media (prefers-reduced-motion: reduce) {
