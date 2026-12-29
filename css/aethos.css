@@ -1,5 +1,5 @@
 /* AETHOS — futuristic AI-era branding studio (fictional, own IP)
-   Hand-coded, no framework, no build. Design tokens + non-sectional stage shell. */
+   Plain CSS, no framework, no build. Design tokens + non-sectional stage shell. */
 
 /* Self-hosted, latin-subset (see build/get_fonts.py + subset_fonts.py). */
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/spacegrotesk-500.woff2") format("woff2"); }
