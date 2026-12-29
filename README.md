@@ -2,7 +2,7 @@
 
 A portfolio demo: the website of a fictional, futuristic branding and marketing
 studio. Own IP, no real client involved. Built to show a bold, non-templated web
-design that still loads clean, hand-coded with no framework and no build step.
+design that still loads clean, in plain HTML, CSS and JavaScript with no framework and no build step.
 
 Live: https://aethos.helban.dev
 
